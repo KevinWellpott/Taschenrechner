@@ -1,0 +1,82 @@
+body {
+    background-color: black;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 22px;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.result {
+    height: 10vh;
+    width: 100%;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 0;
+    border: 1px solid green;
+    border-radius: 10px;
+    box-shadow: 0 0 25px 0 rgba(19, 195, 54, 0.5);
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+.table {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 0;
+    margin: 0;
+}
+
+.td {
+    width: 10vh;
+    height: 10vh;
+    border: 1px solid green;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 25px 0 rgba(19, 195, 54, 0.5);
+}
+
+.td:hover {
+    cursor: pointer;
+    box-shadow: 0 0 100px 3px rgba(19, 195, 54, 0.5);
+    background-color: rgba(0, 128, 0, 0.154);
+}
+
+#result {
+    background-color: green;
+}
+
+#result:hover {
+    box-shadow: 0 0 100px 3px rgba(19, 195, 54, 0.5);
+    background-color: rgba(212, 15, 176, 0.154);
+}
+
+#resultArea {
+    margin-left: 24px;
+}
+
+.delbtn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 10vh;
+    height: 10vh;
+    border: 1px solid green;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 25px 0 rgba(19, 195, 54, 0.5);
+}
